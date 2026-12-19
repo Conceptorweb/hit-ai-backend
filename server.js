@@ -351,13 +351,13 @@ app.post("/ask", async (req, res) => {
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
-        model: "gpt-4o-mini",
+        model: "gpt-6-luna",
+        reasoning_effort: "none",
         messages: [
           { role: "system", content: systemPrompt },
           { role: "user", content: question }
         ],
-        max_tokens: maxTokens,
-        temperature: 0.3
+        max_completion_tokens: maxTokens
       })
     });
 
